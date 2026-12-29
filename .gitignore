@@ -1,0 +1,12 @@
+.venv/
+.idea/
+__pycache__/
+*.pyc
+
+# podpisane dokumenty i klucze nie powinny trafić do repozytorium
+*.pdf
+*.p7s
+*.p12
+*.pfx
+*.key
+*.pem
